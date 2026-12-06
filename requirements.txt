@@ -21,6 +21,10 @@ decorator
 # Pandas
 numpy
 pandas
+openpyxl
+
+# MongoDB
+pymongo
 
 # iCrawler
 Pillow
