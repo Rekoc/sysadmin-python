@@ -48,6 +48,7 @@ def call_Popen(cmd: list[str]):
         )
         output, ret = rt_proc.communicate()
     except Exception as e:
+        print(f"Popen exception : {e}")
         if rt_proc is not None and rt_proc.poll() is None:
             # We do not leave zombies behind
             rt_proc.kill()
