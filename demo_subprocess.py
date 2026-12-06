@@ -56,7 +56,7 @@ def call_Popen(cmd: list[str]):
         if rt_proc.returncode != 0:
             # An error occurs during the process excution
             print(f"Returned value is {rt_proc.returncode} : an error occurs !")
-    return output, rt_proc.returncode if rt_proc is not None else rt_proc.returncode
+    return output, rt_proc.returncode if rt_proc is not None else None
 
 def main():
     # Please update "lo0" to something else
